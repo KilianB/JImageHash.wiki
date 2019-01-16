@@ -1,6 +1,11 @@
 
 Figuring out which algorithm to use with which settings is a bit tricky. Starting with version <i>2.0.0</i> the `AlgorithmBenchmarker` allows you to directly look at your test images and composes statistics on how the individual algorithm are doing.
 
+## Preconditions
+
+The benchmark utility requires JavaFX which is not a automatically imported dependency of JImageHash to keep the dependency tree as clean as possible. If you did not clone the project but imported JImageHash and use a newer JDKs which stopped shipping JavaFX by defaul,  make sure to explicitly declare javafx dependencies in your pom. https://mvnrepository.com/search?q=javafx
+
+
 ````Java
 
 //Easy setup. Configure a SingleImageMatcher with the algorithms you want to test.
