@@ -5,6 +5,7 @@ Figuring out which algorithm to use with which settings is a bit tricky. Startin
 
 The benchmark utility requires JavaFX which is not a automatically imported dependency of JImageHash to keep the dependency tree as clean as possible. If you did not clone the project but imported JImageHash and use a newer JDKs which stopped shipping JavaFX by defaul,  make sure to explicitly declare javafx dependencies in your pom. https://mvnrepository.com/search?q=javafx
 
+## Sample 
 
 ````Java
 
