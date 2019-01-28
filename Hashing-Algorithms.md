@@ -90,6 +90,8 @@ Works identical RotPHash. The values are computed in buckets but now the average
 
 The HOG (Histogram of gradients) is a feature descriptor traditionally used in machine learning to identify shapes. The concept can be found in the paper <a href="http://lear.inrialpes.fr/people/triggs/pubs/Dalal-cvpr05.pdf">Histograms of Oriented Gradients for Human Detection</a> by Navneet Dalal and Bill Triggs.
 
+<p align="center"><image src="https://user-images.githubusercontent.com/9025925/47957324-0cffd400-dfb4-11e8-93de-76e20ab09a75.png"/></p>
+
 The hog works similar to dHash by calculating gradients and mapping these to buckets related to the angle of the gradients. The following image shows the features of normalized hog values calculated for the test image.
 <p align="center"><image src="https://user-images.githubusercontent.com/9025925/47957324-0cffd400-dfb4-11e8-93de-76e20ab09a75.png"/></p>
 The hog hash still is experimental, while it does allow to differentiate between different images, the computation cost does to justify it's poor performance. The original hog descriptor has 4k+ byte features which are much much more information than our usual 64 bit! hash. 
